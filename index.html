@@ -18,5 +18,37 @@
             <input type="text" id="searchInput" placeholder="Поиск товара...">
             <span class="search-icon">  </span>
         </div>
+    </header>
+
+     <div class="main-container">
+
+
+        <aside class="sidebar">
+   
+            <h3>Категории</h3>
+        
+            <ul class="categories" id="categoryList">
+                <li class="category-item" data-category="heroes">
+                    <span class="cat-name">Герои</span>
+                    <span class="cat-check">✓</span>
+                </li>
+                <li class="category-item" data-category="villains">
+                    <span class="cat-name">Злодеи</span>
+                    <span class="cat-check">✓</span>
+                </li>
+                <li class="category-item" data-category="princesses">
+                    <span class="cat-name">Принцессы</span>
+                    <span class="cat-check">✓</span>
+                </li>
+            </ul>
+
+          
+            <h3>Цена, ₽</h3>
+            <div class="price-filter">
+                <input type="number" id="minPrice" placeholder="От">
+                <input type="number" id="maxPrice" placeholder="До">
+            </div>
+        </aside>
+
 </body>
 </html>
