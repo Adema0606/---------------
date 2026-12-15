@@ -23,3 +23,18 @@ let products = [
     { id: 20, name: "Кукла Бель «Красавица и Чудовище»", price: 2500, category: "princesses", categoryName: "Принцессы" },
     { id: 21, name: "Конструктор «Замок Эльзы»", price: 2990, category: "princesses", categoryName: "Принцессы" },
 ];
+
+// сетка товаров
+const productsGrid = document.getElementById('productsGrid');
+// поиск
+const searchInput = document.getElementById('searchInput');
+// фильтр цены
+const minPriceInput = document.getElementById('minPrice');
+const maxPriceInput = document.getElementById('maxPrice');
+// категории
+const categoryItems = document.querySelectorAll('.category-item');
+// модалка
+const modal = document.getElementById('productModal');
+const openModalBtn = document.getElementById('openModalBtn');
+const closeModalBtn = document.getElementById('closeModalBtn');
+const saveProductBtn = document.getElementById('saveProductBtn');
