@@ -24,25 +24,18 @@ let products = [
     { id: 21, name: "Конструктор «Замок Эльзы»", price: 2990, category: "princesses", categoryName: "Принцессы", image: "images/castle.jpg" },
 ];
 
-// сетка товаров
 const productsGrid = document.getElementById('productsGrid');
-// поиск
 const searchInput = document.getElementById('searchInput');
-// фильтр цены
 const minPriceInput = document.getElementById('minPrice');
 const maxPriceInput = document.getElementById('maxPrice');
-// категории
 const categoryItems = document.querySelectorAll('.category-item');
-// модалка
 const modal = document.getElementById('productModal');
 const openModalBtn = document.getElementById('openModalBtn');
 const closeModalBtn = document.getElementById('closeModalBtn');
 const saveProductBtn = document.getElementById('saveProductBtn');
 
-// тут храню выбранные категории
 let selectedCategories = [];
 
-// при клике категория выбирается или убирается
 categoryItems.forEach(item => {
     item.addEventListener('click', () => {
         const cat = item.dataset.category;
@@ -59,11 +52,9 @@ categoryItems.forEach(item => {
     });
 });
 
-
-
-// рисует карточки товаров
 function renderProducts() {
-    productsGrid.innerHTML = '';
+    
+productsGrid.innerHTML = '';
 
     const searchTerm = searchInput.value.toLowerCase();
     const minPrice = parseFloat(minPriceInput.value) || 0;
@@ -72,7 +63,8 @@ function renderProducts() {
     const filteredProducts = products.filter(product => {
         const matchesSearch = product.name.toLowerCase().includes(searchTerm);
         const matchesPrice = product.price >= minPrice && product.price <= maxPrice;
-        const matchesCategory = selectedCategories.length === 0 || selectedCategories.includes(product.category);
+        const matchesCategory = selectedCategories.length === 0
+            || selectedCategories.includes(product.category);
 
         return matchesSearch && matchesPrice && matchesCategory;
     });
@@ -81,7 +73,7 @@ function renderProducts() {
         const card = document.createElement('div');
         card.className = 'product-card';
         card.innerHTML = `
-            <div class="product-image-placeholder">Фото</div>
+            <img src="${product.image}" alt="${product.name}" class="product-img">
             <h4>${product.name}</h4>
             <p class="category">${product.categoryName}</p>
             <p class="price">${product.price} ₽</p>
@@ -94,6 +86,10 @@ searchInput.addEventListener('input', renderProducts);
 minPriceInput.addEventListener('input', renderProducts);
 maxPriceInput.addEventListener('input', renderProducts);
 
+openModalBtn.addEventListener('click', () => {
+    modal.style.display = 'block';
+});
+
 closeModalBtn.addEventListener('click', () => {
     modal.style.display = 'none';
 });
@@ -104,14 +100,12 @@ window.addEventListener('click', (e) => {
     }
 });
 
-
 saveProductBtn.addEventListener('click', () => {
     const name = document.getElementById('newName').value;
     const price = document.getElementById('newPrice').value;
     const categoryValue = document.getElementById('newCategory').value;
 
     if (name && price) {
-        // названия категорий для новых товаров
         const categoryNames = {
             "heroes": "Герои",
             "villains": "Злодеи",
@@ -123,13 +117,13 @@ saveProductBtn.addEventListener('click', () => {
             name: name,
             price: parseFloat(price),
             category: categoryValue,
-            categoryName: categoryNames[categoryValue]
+            categoryName: categoryNames[categoryValue],
+            image: "images/placeholder.jpg"
         };
 
         products.push(newProduct);
         renderProducts();
 
-        // очищаю поля и закрываю окно
         document.getElementById('newName').value = '';
         document.getElementById('newPrice').value = '';
         modal.style.display = 'none';
@@ -137,6 +131,5 @@ saveProductBtn.addEventListener('click', () => {
         alert('Пожалуйста, заполни название и цену!');
     }
 });
-
 
 renderProducts();
