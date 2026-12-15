@@ -1,0 +1,7 @@
+    { id: 1, name: "Фигурка Микки Мауса", price: 1290, category: "heroes", categoryName: "Герои" },
+    { id: 2, name: "Фигурка Дональда Дака", price: 1190, category: "heroes", categoryName: "Герои" },
+    { id: 3, name: "Фигурка Питера Пэна", price: 1390, category: "heroes", categoryName: "Герои" },
+    { id: 4, name: "Плюшевый Винни-Пух", price: 1790, category: "heroes", categoryName: "Герои" },
+    { id: 5, name: "Фигурка Симбы «Король Лев»", price: 1590, category: "heroes", categoryName: "Герои" },
+    { id: 6, name: "Фигурка Аладдина", price: 1490, category: "heroes", categoryName: "Герои" },
+    { id: 7, name: "Настольная игра «История игрушек: Путешествие»", price: 1590, category: "heroes", categoryName: "Герои" },
