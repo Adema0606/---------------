@@ -103,3 +103,37 @@ window.addEventListener('click', (e) => {
         modal.style.display = 'none';
     }
 });
+
+
+saveProductBtn.addEventListener('click', () => {
+    const name = document.getElementById('newName').value;
+    const price = document.getElementById('newPrice').value;
+    const categoryValue = document.getElementById('newCategory').value;
+
+    if (name && price) {
+        // названия категорий для новых товаров
+        const categoryNames = {
+            "heroes": "Герои",
+            "villains": "Злодеи",
+            "princesses": "Принцессы"
+        };
+
+        const newProduct = {
+            id: Date.now(),
+            name: name,
+            price: parseFloat(price),
+            category: categoryValue,
+            categoryName: categoryNames[categoryValue]
+        };
+
+        products.push(newProduct);
+        renderProducts();
+
+        // очищаю поля и закрываю окно
+        document.getElementById('newName').value = '';
+        document.getElementById('newPrice').value = '';
+        modal.style.display = 'none';
+    } else {
+        alert('Пожалуйста, заполни название и цену!');
+    }
+});
