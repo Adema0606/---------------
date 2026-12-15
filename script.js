@@ -1,3 +1,4 @@
+let products = [
     { id: 1, name: "Фигурка Микки Мауса", price: 1290, category: "heroes", categoryName: "Герои" },
     { id: 2, name: "Фигурка Дональда Дака", price: 1190, category: "heroes", categoryName: "Герои" },
     { id: 3, name: "Фигурка Питера Пэна", price: 1390, category: "heroes", categoryName: "Герои" },
@@ -12,3 +13,13 @@
     { id: 11, name: "Фигурка Джафара", price: 1890, category: "villains", categoryName: "Злодеи" },
     { id: 12, name: "Фигурка Капитана Крюка", price: 1590, category: "villains", categoryName: "Злодеи" },
     { id: 13, name: "Фигурка Скар «Король Лев»", price: 1790, category: "villains", categoryName: "Злодеи" },
+
+    { id: 14, name: "Кукла Эльза «Холодное сердце»", price: 2490, category: "princesses", categoryName: "Принцессы" },
+    { id: 15, name: "Кукла Ариэль «Русалочка»", price: 2290, category: "princesses", categoryName: "Принцессы" },
+    { id: 16, name: "Кукла Белоснежка с зеркалом", price: 2190, category: "princesses", categoryName: "Принцессы" },
+    { id: 17, name: "Кукла Золушка в бальном платье", price: 2390, category: "princesses", categoryName: "Принцессы" },
+    { id: 18, name: "Кукла Рапунцель с длинными волосами", price: 2590, category: "princesses", categoryName: "Принцессы" },
+    { id: 19, name: "Кукла Жасмин «Аладдин»", price: 2290, category: "princesses", categoryName: "Принцессы" },
+    { id: 20, name: "Кукла Бель «Красавица и Чудовище»", price: 2500, category: "princesses", categoryName: "Принцессы" },
+    { id: 21, name: "Конструктор «Замок Эльзы»", price: 2990, category: "princesses", categoryName: "Принцессы" },
+];
