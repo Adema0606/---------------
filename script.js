@@ -137,3 +137,6 @@ saveProductBtn.addEventListener('click', () => {
         alert('Пожалуйста, заполни название и цену!');
     }
 });
+
+
+renderProducts();
