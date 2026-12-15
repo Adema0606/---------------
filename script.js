@@ -5,3 +5,10 @@
     { id: 5, name: "Фигурка Симбы «Король Лев»", price: 1590, category: "heroes", categoryName: "Герои" },
     { id: 6, name: "Фигурка Аладдина", price: 1490, category: "heroes", categoryName: "Герои" },
     { id: 7, name: "Настольная игра «История игрушек: Путешествие»", price: 1590, category: "heroes", categoryName: "Герои" },
+
+    { id: 8, name: "Фигурка Урсулы «Русалочка»", price: 1790, category: "villains", categoryName: "Злодеи" },
+    { id: 9, name: "Фигурка Малефисенты", price: 1990, category: "villains", categoryName: "Злодеи" },
+    { id: 10, name: "Фигурка Круэллы де Виль", price: 1690, category: "villains", categoryName: "Злодеи" },
+    { id: 11, name: "Фигурка Джафара", price: 1890, category: "villains", categoryName: "Злодеи" },
+    { id: 12, name: "Фигурка Капитана Крюка", price: 1590, category: "villains", categoryName: "Злодеи" },
+    { id: 13, name: "Фигурка Скар «Король Лев»", price: 1790, category: "villains", categoryName: "Злодеи" },
