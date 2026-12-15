@@ -38,3 +38,23 @@ const modal = document.getElementById('productModal');
 const openModalBtn = document.getElementById('openModalBtn');
 const closeModalBtn = document.getElementById('closeModalBtn');
 const saveProductBtn = document.getElementById('saveProductBtn');
+
+// тут храню выбранные категории
+let selectedCategories = [];
+
+// при клике категория выбирается или убирается
+categoryItems.forEach(item => {
+    item.addEventListener('click', () => {
+        const cat = item.dataset.category;
+
+        if (selectedCategories.includes(cat)) {
+            selectedCategories = selectedCategories.filter(c => c !== cat);
+            item.classList.remove('active');
+        } else {
+            selectedCategories.push(cat);
+            item.classList.add('active');
+        }
+
+        renderProducts();
+    });
+});
