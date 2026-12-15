@@ -94,3 +94,6 @@ searchInput.addEventListener('input', renderProducts);
 minPriceInput.addEventListener('input', renderProducts);
 maxPriceInput.addEventListener('input', renderProducts);
 
+closeModalBtn.addEventListener('click', () => {
+    modal.style.display = 'none';
+});
