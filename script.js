@@ -97,3 +97,9 @@ maxPriceInput.addEventListener('input', renderProducts);
 closeModalBtn.addEventListener('click', () => {
     modal.style.display = 'none';
 });
+
+window.addEventListener('click', (e) => {
+    if (e.target === modal) {
+        modal.style.display = 'none';
+    }
+});
