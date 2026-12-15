@@ -89,3 +89,8 @@ function renderProducts() {
         productsGrid.appendChild(card);
     });
 }
+
+searchInput.addEventListener('input', renderProducts);
+minPriceInput.addEventListener('input', renderProducts);
+maxPriceInput.addEventListener('input', renderProducts);
+
